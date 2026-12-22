@@ -1,0 +1,13 @@
+id = "crafting-tweaks"
+name = "CraftingTweaks"
+version = "0.1.0"
+version_message = "First release."
+author = "aproposmath"
+description = "Makes the window of crafting devices (fabricator, stove, ...) resizable, so that longer job lists fit, and adds buttons to copy and paste the job list as text. Needs TorpediaML."
+required_game_version = ">= 0.1.6091"
+
+[torpediaml]
+required_version = "0.3.0"
+
+[torpediaml.github]
+url = "https://github.com/aproposmath/TorpediaCraftingTweaks"

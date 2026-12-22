@@ -1,0 +1,5 @@
+id = "crafting-tweaks-probe"
+name = "CraftingTweaks probe"
+version = "0.0.1"
+description = "In-game test driver for CraftingTweaks."
+assets = []
